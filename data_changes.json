@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29T07:10:34.646261",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2150,
-      "date_range": "2022-01-09 00:00:00 to 2026-11-22 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-11-29T07:20:36.010438",
     "comparison": {
       "is_new_data": false,
@@ -991,6 +981,16 @@
   },
   {
     "timestamp": "2026-11-29T23:40:29.467041",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2150,
+      "date_range": "2022-01-09 00:00:00 to 2026-11-22 00:00:00",
+      "brands": 9,
+      "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-11-29T23:50:30.217678",
     "comparison": {
       "is_new_data": false,
       "total_records": 2150,

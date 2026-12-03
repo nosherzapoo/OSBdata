@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T04:00:46.079300",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2150,
-      "date_range": "2022-01-09 00:00:00 to 2026-11-22 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-03T04:10:35.863022",
     "comparison": {
       "is_new_data": false,
@@ -997,6 +987,44 @@
       "date_range": "2022-01-09 00:00:00 to 2026-11-22 00:00:00",
       "brands": 9,
       "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-03T20:40:34.501491",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2127,
+      "date_range": "2022-01-09 00:00:00 to 2026-11-29 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2150 to 2127",
+          "previous": 2150,
+          "current": 2127
+        },
+        {
+          "type": "date_range",
+          "description": "Date range changed from 2022-01-09 00:00:00 to 2026-11-22 00:00:00 to 2022-01-09 00:00:00 to 2026-11-29 00:00:00",
+          "previous": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-11-22 00:00:00'))",
+          "current": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-11-29 00:00:00'))"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "BetMGM: New weekly data available",
+          "brand": "BetMGM",
+          "new_date": "2026-11-29 00:00:00",
+          "previous_date": "2026-11-22 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "BetMGM: GGR changed by -59.4% ($3,973,278 \u2192 $1,614,018)",
+          "brand": "BetMGM",
+          "change_percent": -59.37817590412753,
+          "previous_ggr": 3973278.0,
+          "current_ggr": 1614018.0
+        }
+      ]
     }
   }
 ]

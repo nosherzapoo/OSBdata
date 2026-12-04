@@ -1,52 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T21:00:43.639924",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2158,
-      "date_range": "2022-01-09 00:00:00 to 2026-11-29 00:00:00",
-      "brands": 9,
-      "changes": [
-        {
-          "type": "record_count",
-          "description": "Total records changed from 2112 to 2158",
-          "previous": 2112,
-          "current": 2158
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "FanDuel: New weekly data available",
-          "brand": "FanDuel",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "FanDuel: GGR changed by 24.1% ($24,939,037 \u2192 $30,948,932)",
-          "brand": "FanDuel",
-          "change_percent": 24.098345886870955,
-          "previous_ggr": 24939036.679999985,
-          "current_ggr": 30948932.0
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "DraftKings Sport Book: New weekly data available",
-          "brand": "DraftKings Sport Book",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "DraftKings Sport Book: GGR changed by 20.3% ($22,526,183 \u2192 $27,092,551)",
-          "brand": "DraftKings Sport Book",
-          "change_percent": 20.271378028619807,
-          "previous_ggr": 22526183.240000002,
-          "current_ggr": 27092551.0
-        }
-      ]
-    }
-  },
-  {
     "timestamp": "2026-12-03T21:10:35.141808",
     "comparison": {
       "is_new_data": false,
@@ -1028,6 +981,16 @@
   },
   {
     "timestamp": "2026-12-04T13:30:37.991201",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2158,
+      "date_range": "2022-01-09 00:00:00 to 2026-11-29 00:00:00",
+      "brands": 9,
+      "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-04T13:40:31.638005",
     "comparison": {
       "is_new_data": false,
       "total_records": 2158,

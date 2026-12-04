@@ -1,89 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T20:50:38.721276",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2112,
-      "date_range": "2022-01-09 00:00:00 to 2026-11-29 00:00:00",
-      "brands": 9,
-      "changes": [
-        {
-          "type": "record_count",
-          "description": "Total records changed from 2127 to 2112",
-          "previous": 2127,
-          "current": 2112
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "ESPN Bet: New weekly data available",
-          "brand": "ESPN Bet",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Caesars Sport Book: New weekly data available",
-          "brand": "Caesars Sport Book",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "Caesars Sport Book: GGR changed by 43.6% ($3,112,651 \u2192 $4,469,565)",
-          "brand": "Caesars Sport Book",
-          "change_percent": 43.59353167783648,
-          "previous_ggr": 3112650.6519999974,
-          "current_ggr": 4469565.0
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Fanatics: New weekly data available",
-          "brand": "Fanatics",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "Fanatics: GGR changed by -44.5% ($8,498,971 \u2192 $4,715,939)",
-          "brand": "Fanatics",
-          "change_percent": -44.5116473511911,
-          "previous_ggr": 8498971.0,
-          "current_ggr": 4715939.0
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Rush Street Interactive: New weekly data available",
-          "brand": "Rush Street Interactive",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "Rush Street Interactive: GGR changed by -34.8% ($1,239,654 \u2192 $808,047)",
-          "brand": "Rush Street Interactive",
-          "change_percent": -34.81670288645054,
-          "previous_ggr": 1239654.0,
-          "current_ggr": 808047.3500000003
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Bally Bet: New weekly data available",
-          "brand": "Bally Bet",
-          "new_date": "2026-11-29 00:00:00",
-          "previous_date": "2026-11-22 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "Bally Bet: GGR changed by 73.0% ($213,289 \u2192 $369,050)",
-          "brand": "Bally Bet",
-          "change_percent": 73.02814653384061,
-          "previous_ggr": 213288.9979999998,
-          "current_ggr": 369050.0
-        }
-      ]
-    }
-  },
-  {
     "timestamp": "2026-12-03T21:00:43.639924",
     "comparison": {
       "is_new_data": false,
@@ -1102,6 +1018,16 @@
   },
   {
     "timestamp": "2026-12-04T13:20:38.033023",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2158,
+      "date_range": "2022-01-09 00:00:00 to 2026-11-29 00:00:00",
+      "brands": 9,
+      "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-04T13:30:37.991201",
     "comparison": {
       "is_new_data": false,
       "total_records": 2158,

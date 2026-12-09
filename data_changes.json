@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T04:10:38.393762",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2158,
-      "date_range": "2022-01-09 00:00:00 to 2026-11-29 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-09T04:20:31.710818",
     "comparison": {
       "is_new_data": false,
@@ -1002,6 +992,73 @@
           "description": "Total records changed from 2158 to 2148",
           "previous": 2158,
           "current": 2148
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-09T20:50:26.645200",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2109,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2148 to 2109",
+          "previous": 2148,
+          "current": 2109
+        },
+        {
+          "type": "date_range",
+          "description": "Date range changed from 2022-01-09 00:00:00 to 2026-11-29 00:00:00 to 2022-01-09 00:00:00 to 2026-12-06 00:00:00",
+          "previous": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-11-29 00:00:00'))",
+          "current": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-12-06 00:00:00'))"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "FanDuel: New weekly data available",
+          "brand": "FanDuel",
+          "new_date": "2026-12-06 00:00:00",
+          "previous_date": "2026-11-29 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "FanDuel: GGR changed by -43.3% ($30,948,932 \u2192 $17,535,946)",
+          "brand": "FanDuel",
+          "change_percent": -43.339090731790066,
+          "previous_ggr": 30948932.0,
+          "current_ggr": 17535946.27999999
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Caesars Sport Book: New weekly data available",
+          "brand": "Caesars Sport Book",
+          "new_date": "2026-12-06 00:00:00",
+          "previous_date": "2026-11-29 00:00:00"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Bally Bet: New weekly data available",
+          "brand": "Bally Bet",
+          "new_date": "2026-12-06 00:00:00",
+          "previous_date": "2026-11-29 00:00:00"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "BetMGM: New weekly data available",
+          "brand": "BetMGM",
+          "new_date": "2026-12-06 00:00:00",
+          "previous_date": "2026-11-29 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "BetMGM: GGR changed by 252.2% ($1,614,018 \u2192 $5,684,961)",
+          "brand": "BetMGM",
+          "change_percent": 252.2242064149867,
+          "previous_ggr": 1614017.69,
+          "current_ggr": 5684961.0
         }
       ]
     }

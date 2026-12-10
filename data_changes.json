@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T03:40:38.216676",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2166,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-10T03:50:40.183818",
     "comparison": {
       "is_new_data": false,
@@ -1002,6 +992,30 @@
           "description": "Total records changed from 2166 to 2142",
           "previous": 2166,
           "current": 2142
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-10T20:20:36.459940",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 1897,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
+      "brands": 8,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2142 to 1897",
+          "previous": 2142,
+          "current": 1897
+        },
+        {
+          "type": "removed_brands",
+          "description": "Brands removed: Caesars Sport Book",
+          "brands": [
+            "Caesars Sport Book"
+          ]
         }
       ]
     }

@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T04:20:37.224351",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2166,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-10T04:30:36.214154",
     "comparison": {
       "is_new_data": false,
@@ -1018,6 +1008,30 @@
       "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
       "brands": 8,
       "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-10T21:00:44.960432",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2154,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 1897 to 2154",
+          "previous": 1897,
+          "current": 2154
+        },
+        {
+          "type": "new_brands",
+          "description": "New brands detected: Caesars Sport Book",
+          "brands": [
+            "Caesars Sport Book"
+          ]
+        }
+      ]
     }
   }
 ]

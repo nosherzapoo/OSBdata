@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T03:50:41.073396",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2186,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-18T04:00:29.486383",
     "comparison": {
       "is_new_data": false,
@@ -997,6 +987,31 @@
       "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
       "brands": 9,
       "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-18T20:40:31.408931",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2166,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2186 to 2166",
+          "previous": 2186,
+          "current": 2166
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "ESPN Bet: GGR changed by -99.0% ($38,868,206 \u2192 $382,320)",
+          "brand": "ESPN Bet",
+          "change_percent": -99.0163679537975,
+          "previous_ggr": 38868206.0,
+          "current_ggr": 382320.1300000001
+        }
+      ]
     }
   }
 ]

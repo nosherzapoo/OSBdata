@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23T01:00:45.272356",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2174,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-23T01:10:35.891375",
     "comparison": {
       "is_new_data": false,
@@ -997,6 +987,66 @@
       "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
       "brands": 9,
       "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-23T17:40:31.559531",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2146,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-20 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2174 to 2146",
+          "previous": 2174,
+          "current": 2146
+        },
+        {
+          "type": "date_range",
+          "description": "Date range changed from 2022-01-09 00:00:00 to 2026-12-13 00:00:00 to 2022-01-09 00:00:00 to 2026-12-20 00:00:00",
+          "previous": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-12-13 00:00:00'))",
+          "current": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-12-20 00:00:00'))"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Caesars Sport Book: New weekly data available",
+          "brand": "Caesars Sport Book",
+          "new_date": "2026-12-20 00:00:00",
+          "previous_date": "2026-12-13 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "Caesars Sport Book: GGR changed by -27.2% ($3,429,110 \u2192 $2,496,824)",
+          "brand": "Caesars Sport Book",
+          "change_percent": -27.187404311906004,
+          "previous_ggr": 3429110.0,
+          "current_ggr": 2496824.0
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Bally Bet: New weekly data available",
+          "brand": "Bally Bet",
+          "new_date": "2026-12-20 00:00:00",
+          "previous_date": "2026-12-13 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "Bally Bet: GGR changed by 151.9% ($139,420 \u2192 $351,216)",
+          "brand": "Bally Bet",
+          "change_percent": 151.91224358054802,
+          "previous_ggr": 139420.0,
+          "current_ggr": 351216.05000000005
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "BetMGM: New weekly data available",
+          "brand": "BetMGM",
+          "new_date": "2026-12-20 00:00:00",
+          "previous_date": "2026-12-13 00:00:00"
+        }
+      ]
     }
   }
 ]

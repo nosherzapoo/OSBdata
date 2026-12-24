@@ -1,73 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23T17:50:39.721129",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2182,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-20 00:00:00",
-      "brands": 9,
-      "changes": [
-        {
-          "type": "record_count",
-          "description": "Total records changed from 2146 to 2182",
-          "previous": 2146,
-          "current": 2182
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "DraftKings Sport Book: New weekly data available",
-          "brand": "DraftKings Sport Book",
-          "new_date": "2026-12-20 00:00:00",
-          "previous_date": "2026-12-13 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "DraftKings Sport Book: GGR changed by 24.4% ($10,810,883 \u2192 $13,453,340)",
-          "brand": "DraftKings Sport Book",
-          "change_percent": 24.442568754231587,
-          "previous_ggr": 10810882.589999998,
-          "current_ggr": 13453340.0
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Fanatics: New weekly data available",
-          "brand": "Fanatics",
-          "new_date": "2026-12-20 00:00:00",
-          "previous_date": "2026-12-13 00:00:00"
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "FanDuel: New weekly data available",
-          "brand": "FanDuel",
-          "new_date": "2026-12-20 00:00:00",
-          "previous_date": "2026-12-13 00:00:00"
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Rush Street Interactive: New weekly data available",
-          "brand": "Rush Street Interactive",
-          "new_date": "2026-12-20 00:00:00",
-          "previous_date": "2026-12-13 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "Rush Street Interactive: GGR changed by 86.1% ($443,334 \u2192 $825,196)",
-          "brand": "Rush Street Interactive",
-          "change_percent": 86.13415618923881,
-          "previous_ggr": 443334.0,
-          "current_ggr": 825196.0
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "ESPN Bet: New weekly data available",
-          "brand": "ESPN Bet",
-          "new_date": "2026-12-20 00:00:00",
-          "previous_date": "2026-12-13 00:00:00"
-        }
-      ]
-    }
-  },
-  {
     "timestamp": "2026-12-23T18:00:43.528446",
     "comparison": {
       "is_new_data": false,
@@ -1049,6 +981,16 @@
   },
   {
     "timestamp": "2026-12-24T10:20:38.979054",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2182,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-20 00:00:00",
+      "brands": 9,
+      "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-24T10:30:44.907710",
     "comparison": {
       "is_new_data": false,
       "total_records": 2182,

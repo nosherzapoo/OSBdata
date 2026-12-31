@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-31T01:00:42.754045",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2182,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-20 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-31T01:10:38.836471",
     "comparison": {
       "is_new_data": false,
@@ -1018,6 +1008,117 @@
       "date_range": "2022-01-09 00:00:00 to 2026-12-20 00:00:00",
       "brands": 9,
       "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-31T17:50:32.274471",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2190,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-27 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2182 to 2190",
+          "previous": 2182,
+          "current": 2190
+        },
+        {
+          "type": "date_range",
+          "description": "Date range changed from 2022-01-09 00:00:00 to 2026-12-20 00:00:00 to 2022-01-09 00:00:00 to 2026-12-27 00:00:00",
+          "previous": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-12-20 00:00:00'))",
+          "current": "(Timestamp('2022-01-09 00:00:00'), Timestamp('2026-12-27 00:00:00'))"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Caesars Sport Book: New weekly data available",
+          "brand": "Caesars Sport Book",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "Caesars Sport Book: GGR changed by 66.7% ($2,496,824 \u2192 $4,161,267)",
+          "brand": "Caesars Sport Book",
+          "change_percent": 66.66240792302541,
+          "previous_ggr": 2496824.0,
+          "current_ggr": 4161267.0
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "ESPN Bet: New weekly data available",
+          "brand": "ESPN Bet",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Bally Bet: New weekly data available",
+          "brand": "Bally Bet",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Rush Street Interactive: New weekly data available",
+          "brand": "Rush Street Interactive",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "FanDuel: New weekly data available",
+          "brand": "FanDuel",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "FanDuel: GGR changed by 90.5% ($18,550,743 \u2192 $35,330,344)",
+          "brand": "FanDuel",
+          "change_percent": 90.45244710683555,
+          "previous_ggr": 18550743.0,
+          "current_ggr": 35330344.0
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "DraftKings Sport Book: New weekly data available",
+          "brand": "DraftKings Sport Book",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "DraftKings Sport Book: GGR changed by 87.8% ($13,453,340 \u2192 $25,270,206)",
+          "brand": "DraftKings Sport Book",
+          "change_percent": 87.83592773244415,
+          "previous_ggr": 13453340.0,
+          "current_ggr": 25270206.0
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "Fanatics: New weekly data available",
+          "brand": "Fanatics",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "Fanatics: GGR changed by 45.3% ($5,398,942 \u2192 $7,843,918)",
+          "brand": "Fanatics",
+          "change_percent": 45.286206075190286,
+          "previous_ggr": 5398942.0,
+          "current_ggr": 7843918.0
+        },
+        {
+          "type": "new_weekly_data",
+          "description": "BetMGM: New weekly data available",
+          "brand": "BetMGM",
+          "new_date": "2026-12-27 00:00:00",
+          "previous_date": "2026-12-20 00:00:00"
+        }
+      ]
     }
   }
 ]
